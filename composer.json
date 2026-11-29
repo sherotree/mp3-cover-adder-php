@@ -1,0 +1,49 @@
+{
+    "name": "sherotree/mp3-cover-adder",
+    "description": "PHP library to embed album art into MP3 files and edit ID3 tags",
+    "type": "library",
+    "version": "0.1.0",
+    "license": "MIT",
+    "keywords": [
+        "mp3",
+        "id3",
+        "album-art",
+        "cover",
+        "metadata",
+        "audio"
+    ],
+    "authors": [
+        {
+            "name": "Sherotree",
+            "email": "support@sherotree.com"
+        }
+    ],
+    "homepage": "https://www.uwarp.design/mp3-cover-adder",
+    "support": {
+        "issues": "https://github.com/sherotree/mp3-cover-adder-php/issues",
+        "source": "https://github.com/sherotree/mp3-cover-adder-php"
+    },
+    "require": {
+        "php": "^8.1",
+        "james-heinrich/getid3": "^1.9"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sherotree\\Mp3CoverAdder\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sherotree\\Mp3CoverAdder\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
